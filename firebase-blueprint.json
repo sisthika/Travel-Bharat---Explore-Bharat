@@ -1,0 +1,90 @@
+{
+  "entities": {
+    "FavoriteItem": {
+      "title": "FavoriteItem",
+      "description": "A bookmarked Indian state/UT, curated landmark, or travel story belonging to a signed-in traveler.",
+      "type": "object",
+      "properties": {
+        "itemType": { "type": "string", "enum": ["region", "landmark", "story"] },
+        "itemId": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "title": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "subtitle": { "type": "string", "maxLength": 200 },
+        "regionSlug": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "image": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["itemType", "itemId", "title", "subtitle", "regionSlug", "image", "createdAt"]
+    },
+    "Itinerary": {
+      "title": "Itinerary",
+      "description": "A multi-day personal travel itinerary with day-by-day notes belonging to a signed-in traveler.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "regionSlug": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "regionName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "days": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "dayNumber": { "type": "integer" },
+              "title": { "type": "string", "maxLength": 120 },
+              "notes": { "type": "string", "maxLength": 1000 }
+            }
+          }
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "regionSlug", "regionName", "days", "createdAt", "updatedAt"]
+    },
+    "RecentView": {
+      "title": "RecentView",
+      "description": "A synced recently viewed regional dossier entry.",
+      "type": "object",
+      "properties": {
+        "regionSlug": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "regionName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "zone": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "image": { "type": "string", "maxLength": 500 },
+        "viewedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["regionSlug", "regionName", "zone", "image", "viewedAt"]
+    },
+    "CommunityNote": {
+      "title": "CommunityNote",
+      "description": "A public, non-PII travel tip or field note shared for a specific Indian state or UT.",
+      "type": "object",
+      "properties": {
+        "regionSlug": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "regionName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "authorUid": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorLabel": { "type": "string", "minLength": 1, "maxLength": 60 },
+        "tipType": { "type": "string", "enum": ["logistics", "culture", "food", "season"] },
+        "title": { "type": "string", "minLength": 3, "maxLength": 120 },
+        "body": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["regionSlug", "regionName", "authorUid", "authorLabel", "tipType", "title", "body", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/favorites/{favId}": {
+      "schema": { "$ref": "#/entities/FavoriteItem" },
+      "description": "Private bookmarks scoped strictly to the owning user."
+    },
+    "/users/{userId}/itineraries/{itineraryId}": {
+      "schema": { "$ref": "#/entities/Itinerary" },
+      "description": "Private multi-day itineraries scoped strictly to the owning user."
+    },
+    "/users/{userId}/recentViews/{regionSlug}": {
+      "schema": { "$ref": "#/entities/RecentView" },
+      "description": "Private recently viewed dossier history synced across devices."
+    },
+    "/communityNotes/{noteId}": {
+      "schema": { "$ref": "#/entities/CommunityNote" },
+      "description": "Public non-PII community field notes; authenticated owners create/edit/delete their own notes."
+    }
+  }
+}

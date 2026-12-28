@@ -1,0 +1,489 @@
+[
+  {
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "zone": "South",
+    "type": "State",
+    "capital": "Amaravati",
+    "bestTime": "October to March",
+    "categories": [
+      "Religious",
+      "Nature",
+      "Heritage"
+    ],
+    "text": "Andhra Pradesh | State | South India | Amaravati | Tirumala & Araku Valley | Stretching along the Bay of Bengal from the Eastern Ghats coffee valleys to sacred temple hills, Andhra Pradesh blends maritime trade history with living classical dance and bold coastal gastronomy. | Visakhapatnam, Tirupati, Vijayawada | Religious, Nature, Heritage | Kalamkari hand-painted textiles & Kondapalli wooden toys | Gongura pachadi, Pesarattu, Hyderabadi-influenced coastal curries | October to March | Tropical coastal summers; cool misty mornings in Araku Valley. | Tirumala Venkateswara Temple: Ancient Dravidian hill shrine drawing pilgrims across the Seshachalam range.. Araku Valley: Mist-wrapped Eastern Ghats plateau known for tribal coffee estates and waterfalls.. Borra Caves: Million-year-old limestone karst formations descending into the Ananthagiri hills. | andhra pradesh visakhapatnam tirupati vijayawada amaravati tirumala araku valley"
+  },
+  {
+    "slug": "arunachal-pradesh",
+    "name": "Arunachal Pradesh",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Itanagar",
+    "bestTime": "October to April",
+    "categories": [
+      "Adventure",
+      "Nature",
+      "Religious"
+    ],
+    "text": "Arunachal Pradesh | State | Northeast India | Itanagar | Tawang Monastery & Ziro Valley | Known as the Land of the Dawn-Lit Mountains, Arunachal Pradesh rises from subtropical river valleys to snowbound Buddhist passes where orchid forests and Apatani bamboo villages endure. | Tawang, Ziro, Bomdila | Adventure, Nature, Religious | Monpa handmade paper, cane weaving & wood mask carving | Thukpa, Bamboo shoot curries, Pika pila & millet apong | October to April | Alpine chill above 3,000 m; monsoon rains peak June to September. | Tawang Monastery: India’s largest Buddhist monastery overlooking the dramatic Tawang Chu valley.. Ziro Valley: Highland rice plateau framed by pine ridges and indigenous Apatani hamlets.. Sela Pass: High-altitude Himalayan gateway beside frozen glacial lakes and prayer flags. | arunachal pradesh tawang ziro bomdila itanagar tawang monastery ziro valley"
+  },
+  {
+    "slug": "assam",
+    "name": "Assam",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Dispur",
+    "bestTime": "November to April",
+    "categories": [
+      "Nature",
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Assam | State | Northeast India | Dispur | Kaziranga National Park | Anchored by the braided Brahmaputra river, Assam pairs floodplains sheltering the greater one-horned rhinoceros with emerald tea estates, Vaishnava river-island monasteries, and golden muga silk looms. | Guwahati, Kaziranga, Majuli | Nature, Heritage, Religious | Muga golden silk weaving, Sarthebari bell-metal & bamboo masks | Khar, Masor tenga, Pitha & Assam orthodox black tea | November to April | Pleasant dry winters ideal for wildlife safaris; lush monsoon summers. | Kaziranga National Park: Tall elephant-grass floodplains home to two-thirds of the world’s one-horned rhinos.. Majuli River Island: World’s largest inhabited river island preserving neo-Vaishnava satras and mask art.. Kamakhya Temple: Hilltop Shakti Peetha overlooking Guwahati and the sweeping Brahmaputra. | assam guwahati kaziranga majuli dispur kaziranga national park"
+  },
+  {
+    "slug": "bihar",
+    "name": "Bihar",
+    "zone": "East",
+    "type": "State",
+    "capital": "Patna",
+    "bestTime": "October to March",
+    "categories": [
+      "Religious",
+      "Heritage"
+    ],
+    "text": "Bihar | State | East India | Patna | Mahabodhi Temple & Nalanda | Cradle of ancient learning and contemplative traditions, Bihar traces the footsteps of the Buddha and Mahavira through monastic universities, sandstone pillars, and historic river cities. | Bodh Gaya, Nalanda, Rajgir | Religious, Heritage | Madhubani (Mithila) painting, Bhagalpuri tussar silk & Sikki grass work | Litti chokha, Khaja, Sattu paratha & Thekua | October to March | Crisp sunny winters across the Gangetic plains; warm springs. | Mahabodhi Temple: UNESCO brick-and-stone stupa beside the sacred Bodhi Tree in Bodh Gaya.. Nalanda Mahavihara: Ruined monastic university dating back to the 5th century CE.. Rajgir Hills: Ring of wooded hills enclosing hot springs and ancient Buddhist shrines. | bihar bodh gaya nalanda rajgir patna mahabodhi temple"
+  },
+  {
+    "slug": "chhattisgarh",
+    "name": "Chhattisgarh",
+    "zone": "Central",
+    "type": "State",
+    "capital": "Raipur",
+    "bestTime": "October to March",
+    "categories": [
+      "Nature",
+      "Heritage"
+    ],
+    "text": "Chhattisgarh | State | Central India | Raipur | Chitrakote Falls & Bastar | Forested plateaus, plunging horseshoe waterfalls, and deep indigenous heritage define Chhattisgarh—a quiet heartland of terracotta shrines, sal jungles, and living bell-metal sculpture. | Jagdalpur, Bilaspur, Sirpur | Nature, Heritage | Dhokra lost-wax bronze casting, Bastar wrought iron & Kosa silk | Fara, Chila, Muthia & Aamat seasonal stew | October to March | Waterfalls run fullest September to November; mild dry winters. | Chitrakote Falls: Broad horseshoe cascade plunging nearly 30 meters on the Indravati River.. Sirpur Archaeological Site: Ancient 6th-century brick temple and Buddhist vihara complex.. Kanger Valley National Park: Dense deciduous forest concealing stalactite caves and emerald streams. | chhattisgarh jagdalpur bilaspur sirpur raipur chitrakote falls bastar"
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "zone": "West",
+    "type": "State",
+    "capital": "Panaji",
+    "bestTime": "November to February",
+    "categories": [
+      "Heritage",
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Goa | State | West India | Panaji | Basilica of Bom Jesus & Beaches | Where Konkan laterite villages meet the Arabian Sea, Goa weaves sunlit beaches, spice plantations, and whitewashed baroque churches into a unhurried coastal culture. | Panaji, Old Goa, Margao | Heritage, Nature, Adventure | Azulejo hand-painted tiles, Kunbi weave & bamboo basketry | Goan fish curry, Bebinca, Xacuti & Poi bread | November to February | Dry sunlit coastal breeze in winter; dramatic emerald monsoons. | Basilica of Bom Jesus: UNESCO baroque church in Old Goa constructed of unplastered red laterite.. Fontainhas Latin Quarter: Ochre-walled Panaji lanes lined with tiled balconies and heritage chapels.. Dudhsagar Falls: Four-tiered cascade tumbling through the forested Bhagwan Mahaveer sanctuary. | goa panaji old goa margao basilica of bom jesus beaches"
+  },
+  {
+    "slug": "gujarat",
+    "name": "Gujarat",
+    "zone": "West",
+    "type": "State",
+    "capital": "Gandhinagar",
+    "bestTime": "November to February",
+    "categories": [
+      "Heritage",
+      "Nature",
+      "Religious"
+    ],
+    "text": "Gujarat | State | West India | Gandhinagar | Rann of Kutch & Gir Forest | From the shimmering salt expanse of the Rann of Kutch to Asiatic lion forests and carved stepwells, Gujarat unites maritime mercantile heritage with vivid textile and architectural traditions. | Ahmedabad, Bhuj, Dwarka | Heritage, Nature, Religious | Ajrakh block print, Patan Patola double-ikat silk & Bandhani tie-dye | Gujarati thali, Dhokla, Undhiyu & Khandvi | November to February | Arid crisp winters; ideal salt-desert skies under the full moon. | Great Rann of Kutch: Seasonal white salt desert stretching seamlessly to the winter horizon.. Rani ki Vav: Elaborate subterranean stepwell carved with hundreds of mythological panels.. Gir National Park: Dry teak scrublands preserving the world’s last wild Asiatic lions. | gujarat ahmedabad bhuj dwarka gandhinagar rann of kutch gir forest"
+  },
+  {
+    "slug": "haryana",
+    "name": "Haryana",
+    "zone": "North",
+    "type": "State",
+    "capital": "Chandigarh",
+    "bestTime": "October to March",
+    "categories": [
+      "Religious",
+      "Heritage",
+      "Nature"
+    ],
+    "text": "Haryana | State | North India | Chandigarh | Kurukshetra & Pinjore Gardens | Across fertile plains north of Delhi, Haryana connects ancient epic geography at Kurukshetra with Mughal terraced gardens, rural heritage inns, and vibrant agricultural traditions. | Kurukshetra, Gurugram, Pinjore | Religious, Heritage, Nature | Phulkari embroidery, terracotta pottery & handwoven durries | Bajra khichdi, Kadhi pakora, Churma & Lassi | October to March | Cool pleasant winters; bright dry spring days. | Brahma Sarovar, Kurukshetra: Vast sacred water tank framed by historic ghats and stone shrines.. Pinjore Gardens: Seven-tiered Mughal terraced gardens framed by Shivalik foothills.. Sultanpur National Park: Winter wetland sanctuary hosting migratory waterfowl. | haryana kurukshetra gurugram pinjore chandigarh pinjore gardens"
+  },
+  {
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "zone": "North",
+    "type": "State",
+    "capital": "Shimla",
+    "bestTime": "March to June & September to November",
+    "categories": [
+      "Adventure",
+      "Nature",
+      "Religious"
+    ],
+    "text": "Himachal Pradesh | State | North India | Shimla | Spiti Valley & Rohtang Pass | Rising from cedar-scented hill towns to the cold mountain deserts of Spiti and Kinnaur, Himachal Pradesh bridges colonial ridge promenades with centuries-old Tibetan gompas. | Shimla, Manali, Dharamshala | Adventure, Nature, Religious | Kullu & Kinnauri wool shawls, Chamba Rumal & Kangra miniature painting | Dham feast, Siddu, Chana madra & Babru | March to June & September to November | Crisp mountain summers; high passes close under winter snow. | Key Monastery, Spiti: Tiered whitewashed gompa perched dramatically above the Spiti riverbed.. Chandratal Lake: Crescent alpine tarn reflecting rugged Himalayan scree and bright sky.. Great Himalayan National Park: Protected glacial valleys and deodar forests above Kullu. | himachal pradesh shimla manali dharamshala spiti valley rohtang pass"
+  },
+  {
+    "slug": "jharkhand",
+    "name": "Jharkhand",
+    "zone": "East",
+    "type": "State",
+    "capital": "Ranchi",
+    "bestTime": "October to March",
+    "categories": [
+      "Nature",
+      "Religious"
+    ],
+    "text": "Jharkhand | State | East India | Ranchi | Hundru Falls & Betla Park | Meaning \"Land of Forests,\" Jharkhand spreads across the Chota Nagpur plateau with dramatic granite waterfalls, sal woodlands, ancient rock art, and deep tribal craft traditions. | Ranchi, Deoghar, Jamshedpur | Nature, Religious | Sohrai & Khovar mural painting, Paitkar scrolls & Dokra metalwork | Dhuska, Litti, Rugra mushroom curry & Handia | October to March | Pleasant elevated plateau climate; waterfalls thunder after monsoon. | Hundru Falls: Ninety-eight-meter Subarnarekha cascade carving smooth rocky gorges.. Betla National Park: Sal forest wildlife reserve sheltering elephants, bison, and old forts.. Baidyanath Dham, Deoghar: Historic Jyotirlinga temple complex surrounded by stone shrines. | jharkhand ranchi deoghar jamshedpur hundru falls betla park"
+  },
+  {
+    "slug": "karnataka",
+    "name": "Karnataka",
+    "zone": "South",
+    "type": "State",
+    "capital": "Bengaluru",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Karnataka | State | South India | Bengaluru | Hampi Vijayanagara Ruins | From Hampi’s granite boulder ruins and Hoysala star-shaped temples to misty Western Ghats coffee estates, Karnataka spans royal courts, ancient stone architecture, and coastline. | Hampi, Mysuru, Coorg | Heritage, Nature, Adventure | Channapatna lacquer toys, Mysore silk & Bidriware silver inlay | Bisi bele bath, Neer dosa, Mysore pak & Coorg filter coffee | October to March | Cool elevated plateau weather; lush monsoon hills in Coorg. | Hampi Vijayanagara Ruins: UNESCO boulder-strewn capital with stone chariots and musical pillars.. Mysuru Palace: Indo-Saracenic royal residence celebrated for carved halls and courtyard murals.. Belur & Halebidu: Intricately sculpted Hoysala temples carved from fine soapstone. | karnataka hampi mysuru coorg bengaluru vijayanagara ruins"
+  },
+  {
+    "slug": "kerala",
+    "name": "Kerala",
+    "zone": "South",
+    "type": "State",
+    "capital": "Thiruvananthapuram",
+    "bestTime": "September to March",
+    "categories": [
+      "Nature",
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Kerala | State | South India | Thiruvananthapuram | Kerala Backwaters & Tea Hills | Bounded by the Malabar coast and cardamom hills, Kerala unfolds slowly along palm-fringed backwaters, spice ports, high tea ridges, and classical Kathakali theatres. | Alappuzha, Kochi, Munnar | Nature, Heritage, Religious | Kasavu gold-bordered cotton, Aranmula metal mirrors & coir craft | Sadya banana-leaf feast, Appam & stew, Karimeen pollichathu | September to March | Pleasant breezy winters; rejuvenating monsoon showers June to August. | Alappuzha Backwaters: Network of tranquil brackish canals navigated by hand-stitched kettuvallams.. Fort Kochi: Historic spice harbour with cantilevered fishing nets and merchant bungalows.. Munnar Tea Estates: Rolling mist-covered Western Ghats slopes carpeted in manicured tea rows. | kerala alappuzha kochi munnar thiruvananthapuram backwaters tea hills"
+  },
+  {
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "zone": "Central",
+    "type": "State",
+    "capital": "Bhopal",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature",
+      "Religious"
+    ],
+    "text": "Madhya Pradesh | State | Central India | Bhopal | Khajuraho & Bandhavgarh | At the geographic heart of India, Madhya Pradesh preserves sweeping Vindhya sandstone plateaus, prehistoric rock shelters, sculptural temple complexes, and storied tiger reserves. | Khajuraho, Orchha, Ujjain | Heritage, Nature, Religious | Chanderi & Maheshwari weaves, Gond painting & Bagh block printing | Poha jalebi, Dal bafla, Bhutte ka kees & Seekh delicacies | October to March | Crisp sunny winters ideal for heritage walks and forest drives. | Khajuraho Monuments: Chandela sandstone spires celebrated for luminous medieval relief sculpture.. Sanchi Stupa: Great hemispherical stone stupa preserving finely carved torana gateways.. Orchha Cenotaphs: Bundela riverside chhatris rising above the boulder-strewn Betwa River. | madhya pradesh khajuraho orchha ujjain bhopal bandhavgarh"
+  },
+  {
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "zone": "West",
+    "type": "State",
+    "capital": "Mumbai",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Maharashtra | State | West India | Mumbai | Gateway of India & Ajanta Ellora | Spanning Sahyadri hill forts, ancient rock-cut cave sanctuaries, Deccan vineyards, and the cosmopolitan harbour of Mumbai, Maharashtra unites coastal energy with timeless stonework. | Mumbai, Aurangabad, Pune | Heritage, Nature, Adventure | Paithani silk sarees, Warli tribal painting & Kolhapuri leatherwork | Puran poli, Misal pav, Sol kadhi & Modak | October to March | Dry breezy coastal winters; dramatic green Sahyadri cliffs in monsoon. | Ajanta & Ellora Caves: UNESCO rock-cut Buddhist, Hindu, and Jain sanctuaries carved into basalt cliffs.. Gateway of India: Basalt arch overlooking Mumbai Harbour and historic harbourfront promenades.. Raigad & Sahyadri Forts: Dramatic mountain citadels tracing Maratha architectural ingenuity. | maharashtra mumbai aurangabad pune gateway of india ajanta ellora"
+  },
+  {
+    "slug": "manipur",
+    "name": "Manipur",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Imphal",
+    "bestTime": "October to March",
+    "categories": [
+      "Nature",
+      "Heritage"
+    ],
+    "text": "Manipur | State | Northeast India | Imphal | Loktak Floating Lake | Set inside a ringed emerald valley of the Eastern Himalayas, Manipur is renowned for the floating biomass islands of Loktak Lake, classical Raas Leela dance, and graceful handloom craft. | Imphal, Moirang, Ukhrul | Nature, Heritage | Moibung & Phanek handloom weaving, Longpi black pottery & cane craft | Eromba, Singju, Kangshoi & Chak-hao black rice pudding | October to March | Cool valley winters and clear skies over Loktak Lake. | Loktak Lake: Freshwater lake dotted with floating phumdi rings and fishing canoes.. Keibul Lamjao National Park: World’s only floating national park and refuge of the Sangai deer.. Kangla Fort: Historic moat-ringed seat of the ancient kings of Manipur in Imphal. | manipur imphal moirang ukhrul loktak floating lake"
+  },
+  {
+    "slug": "meghalaya",
+    "name": "Meghalaya",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Shillong",
+    "bestTime": "October to May",
+    "categories": [
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Meghalaya | State | Northeast India | Shillong | Living Root Bridges | Cloud-draped limestone plateaus and deep rainforest canyons define Meghalaya—the \"Abode of Clouds\"—where Khasi communities patiently weave living bridges from banyan roots. | Shillong, Cherrapunji, Dawki | Nature, Adventure | Cane & bamboo mats, Eri silk weaving & carved Khasi drums | Jadoh, Dohneiiong, Nakham & wild forest honey | October to May | Lush mist throughout the year; crystal-clear rivers in autumn and winter. | Nongriat Double-Decker Root Bridge: Generations-old living bridge trained across rushing rainforest streams.. Dawki & Umngot River: Remarkably clear emerald river gliding through rocky foothills.. Nohkalikai Falls: Plunging cliff waterfall framed by the dramatic Sohra plateau. | meghalaya shillong cherrapunji dawki living root bridges"
+  },
+  {
+    "slug": "mizoram",
+    "name": "Mizoram",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Aizawl",
+    "bestTime": "October to March",
+    "categories": [
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Mizoram | State | Northeast India | Aizawl | Phawngpui Blue Mountain | Steep parallel ridges carpeted in bamboo groves and cloud forest shape Mizoram, known for community warmth, bright woven puan textiles, and unhurried mountain panoramas. | Aizawl, Champhai, Lunglei | Nature, Adventure | Handwoven Mizo Puan textiles & intricate bamboo hats | Bai vegetable stew, Vawksa rep, Koat pitha & bamboo shoots | October to March | Mild hill air and clear distant ridge horizons through winter. | Phawngpui Blue Mountain: Highest peak in Mizoram sheltering orchids, rhododendrons, and cliff paths.. Reiek Heritage Village: Traditional Mizo hilltop village overlooking the rolling Aizawl ridges.. Vantawng Falls: Two-tiered cascade descending through dense green bamboo valleys. | mizoram aizawl champhai lunglei phawngpui blue mountain"
+  },
+  {
+    "slug": "nagaland",
+    "name": "Nagaland",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Kohima",
+    "bestTime": "October to May",
+    "categories": [
+      "Adventure",
+      "Heritage"
+    ],
+    "text": "Nagaland | State | Northeast India | Kohima | Dzukou Valley & Hornbill Heritage | Rugged mist-wrapped ranges, terraced hillside villages, and resilient tribal storytelling give Nagaland a distinctive cultural rhythm—culminating each December in the Hornbill gathering. | Kohima, Dimapur, Mon | Adventure, Heritage | Geometric Naga shawls, woodcarving & bead necklaces | Smoked pork with axone, Bamboo shoot curry & Galho rice porridge | October to May | Crisp mountain air; Dzukou Valley lilies bloom in early summer. | Dzukou Valley: High-altitude amphitheatre of sculpted bamboo hills and winding streams.. Kisama Heritage Village: Living architectural showcase of traditional morung halls near Kohima.. Khonoma Green Village: Historic terraced Angami village pioneering community forest conservation. | nagaland kohima dimapur mon dzukou valley hornbill heritage"
+  },
+  {
+    "slug": "odisha",
+    "name": "Odisha",
+    "zone": "East",
+    "type": "State",
+    "capital": "Bhubaneswar",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious",
+      "Nature"
+    ],
+    "text": "Odisha | State | East India | Bhubaneswar | Konark Sun Temple & Chilika | Along the serene Bay of Bengal, Odisha links grand Kalinga sandstone temples and palm-shaded lakes with classical Odissi dance, silver filigree, and delicate palm-leaf engraving. | Konark, Puri, Bhubaneswar | Heritage, Religious, Nature | Pattachitra scroll painting, Ikat Sambalpuri weave & Cuttack silver filigree | Dalma, Pakhala bhata, Chhena poda & Rasagola | October to March | Mild coastal winters; migratory birds throng Chilika November to February. | Konark Sun Temple: UNESCO 13th-century stone monument sculpted as Surya’s celestial chariot.. Chilika Lake: Asia’s largest brackish lagoon sheltering Irrawaddy dolphins and winter birds.. Old Town Bhubaneswar: Dense concentration of curved Kalinga rekha-deula sandstone shrines. | odisha konark puri bhubaneswar sun temple chilika"
+  },
+  {
+    "slug": "punjab",
+    "name": "Punjab",
+    "zone": "North",
+    "type": "State",
+    "capital": "Chandigarh",
+    "bestTime": "October to March",
+    "categories": [
+      "Religious",
+      "Heritage"
+    ],
+    "text": "Punjab | State | North India | Chandigarh | Harmandir Sahib (Golden Temple) | Land of five rivers, golden mustard fields, and unmatched hospitality, Punjab centers on the contemplative serenity of Harmandir Sahib and robust agrarian culinary traditions. | Amritsar, Patiala, Anandpur Sahib | Religious, Heritage | Phulkari embroidered dupattas, Punjabi juttis & Patiala parandas | Sarson da saag & makki di roti, Amritsari kulcha & Lassi | October to March | Crisp sunny days and cool evenings ideal for heritage walks. | Sri Harmandir Sahib: Gilded Sikh sanctum floating in the Amrit Sarovar pool in Amritsar.. Anandpur Sahib: Historic foothill city housing Virasat-e-Khalsa museum architecture.. Qila Mubarak, Patiala: Sprawling Sikh royal fort complex blending Rajput and Mughal arches. | punjab amritsar patiala anandpur sahib chandigarh harmandir sahib golden temple"
+  },
+  {
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "zone": "West",
+    "type": "State",
+    "capital": "Jaipur",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Adventure"
+    ],
+    "text": "Rajasthan | State | West India | Jaipur | Hawa Mahal & Desert Citadels | Hilltop sandstone citadels, frescoed havelis, mirrored courtyards, and the sweeping dunes of the Thar Desert make Rajasthan an enduring masterclass in desert architecture and craft. | Jaipur, Udaipur, Jaisalmer | Heritage, Adventure | Bagru & Sanganer block prints, Blue Pottery, Pichwai & Kundan jewelry | Dal baati churma, Ker sangri, Gatte ki sabzi & Ghewar | October to March | Bright warm winter days and cool desert nights under clear skies. | Hawa Mahal & Amber Fort: Iconic rose-sandstone latticework palace and hilltop Rajput citadel in Jaipur.. Mehrangarh & Blue City: Towering Jodhpur fortress rising directly above indigo-washed lanes.. Jaisalmer Fort: Living golden-sandstone citadel perched on Trikuta Hill overlooking the Thar. | rajasthan jaipur udaipur jaisalmer hawa mahal desert citadels"
+  },
+  {
+    "slug": "sikkim",
+    "name": "Sikkim",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Gangtok",
+    "bestTime": "March to May & October to December",
+    "categories": [
+      "Nature",
+      "Adventure",
+      "Religious"
+    ],
+    "text": "Sikkim | State | Northeast India | Gangtok | Tsomgo Lake & Khangchendzonga | Tucked beneath the towering massif of Khangchendzonga, Sikkim rises rapidly from subtropical cardamom valleys to rhododendron ridges, prayer-flag lakes, and quiet Tibetan monasteries. | Gangtok, Pelling, Lachung | Nature, Adventure, Religious | Thangka scroll painting, Lepcha woven bags & hand-knotted wool carpets | Momos, Gundruk soup, Kinema & Tongba millet brew | March to May & October to December | Crisp mountain visibility in spring and autumn; snow above 3,500 m. | Tsomgo Lake: Glacial high-altitude lake reflecting sharp peaks and shifting cloud bands.. Rumtek Monastery: Important Kagyu Buddhist centre framed by forested Gangtok hillsides.. Yumthang Valley: Alpine valley of hot springs and spring rhododendron blooms. | sikkim gangtok pelling lachung tsomgo lake khangchendzonga"
+  },
+  {
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "zone": "South",
+    "type": "State",
+    "capital": "Chennai",
+    "bestTime": "November to March",
+    "categories": [
+      "Heritage",
+      "Religious",
+      "Nature"
+    ],
+    "text": "Tamil Nadu | State | South India | Chennai | Meenakshi Amman Temple | Anchored by towering polychrome temple gopurams, bronze-casting guilds, Coromandel shore monuments, and misty Nilgiri hills, Tamil Nadu preserves one of the world’s longest living architectural lineages. | Madurai, Thanjavur, Mahabalipuram | Heritage, Religious, Nature | Kanchipuram mulberry silk, Swamimalai lost-wax bronzes & Thanjavur art | Idli sambar, Chettinad pepper dishes, Pongal & filter coffee | November to March | Pleasant breezy winter months ideal for exploring stone temple towns. | Meenakshi Amman Temple: Historic Madurai complex crowned by fourteen intricately sculpted gopurams.. Brihadisvara Temple, Thanjavur: Monumental Chola granite temple crowned by a soaring monolithic vimana.. Mahabalipuram Shore Temple: 7th-century rock-cut rathas and coastal shrines facing the Bay of Bengal. | tamil nadu madurai thanjavur mahabalipuram chennai meenakshi amman temple"
+  },
+  {
+    "slug": "telangana",
+    "name": "Telangana",
+    "zone": "South",
+    "type": "State",
+    "capital": "Hyderabad",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Telangana | State | South India | Hyderabad | Charminar & Golconda Fort | Across the granite-boulder Deccan plateau, Telangana bridges Indo-Islamic minarets and lake forts with Kakatiya star-plan stonework and vibrant handloom traditions. | Hyderabad, Warangal, Nagarjunasagar | Heritage, Religious | Pochampally Ikat weave, Nirmal wooden toys & Karimnagar silver filigree | Hyderabadi biryani, Haleem, Mirchi ka salan & Sarva pindi | October to March | Mild dry Deccan winters suitable for fort climbs and evening walks. | Charminar & Old City: Iconic four-minaret granite arch rising beside historic bangle and pearl bazaars.. Golconda Fort: Acoustic granite citadel commanding panoramic views across Hyderabad.. Ramappa Temple: UNESCO Kakatiya temple crafted from finely carved floating bricks and dark basalt. | telangana hyderabad warangal nagarjunasagar charminar golconda fort"
+  },
+  {
+    "slug": "tripura",
+    "name": "Tripura",
+    "zone": "Northeast",
+    "type": "State",
+    "capital": "Agartala",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Tripura | State | Northeast India | Agartala | Neermahal Palace & Unakoti | Hill-framed valleys, royal whitewater palaces, and ancient rock-cut cliff reliefs lend Tripura a serene, storied presence in India’s northeastern corner. | Agartala, Udaipur, Unakoti | Heritage, Religious | Risa handwoven cloth, split bamboo lampshades & cane furniture | Mui borok, Gudok, Panch phoron tarkari & bamboo shoots | October to March | Mild winters and lush green monsoon valleys. | Neermahal Palace: White Indo-Mughal water palace floating in the center of Rudrasagar Lake.. Unakoti Rock Carvings: Massive hillside bas-reliefs sculpted amidst mossy bamboo ravines.. Ujjayanta Palace: Former royal palace surrounded by formal gardens and twin domes in Agartala. | tripura agartala udaipur unakoti neermahal palace"
+  },
+  {
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "zone": "North",
+    "type": "State",
+    "capital": "Lucknow",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Uttar Pradesh | State | North India | Lucknow | Taj Mahal & Varanasi Ghats | Tracing the sacred arcs of the Ganga and Yamuna, Uttar Pradesh holds India’s highest concentration of classical architecture—from Mughal marble geometry to timeless dawn ghats and nawabi gardens. | Agra, Varanasi, Lucknow | Heritage, Religious | Banarasi silk brocade, Chikankari whitework embroidery & brassware | Awadhi biryani, Bedmi puri, Chaats & Banarasi paan | October to March | Crisp sunlit winter mornings; mist-shrouded dawns along Varanasi. | Taj Mahal, Agra: Ivory-white Makrana marble mausoleum famed for symmetrical gardens and pietra dura.. Varanasi Ganga Ghats: Historic crescent of stone river steps alive with dawn rowing and evening aarti.. Fatehpur Sikri: Red sandstone imperial capital built around vast vaulted courtyards. | uttar pradesh agra varanasi lucknow taj mahal ghats"
+  },
+  {
+    "slug": "uttarakhand",
+    "name": "Uttarakhand",
+    "zone": "North",
+    "type": "State",
+    "capital": "Dehradun",
+    "bestTime": "March to June & September to November",
+    "categories": [
+      "Nature",
+      "Adventure",
+      "Religious"
+    ],
+    "text": "Uttarakhand | State | North India | Dehradun | Valley of Flowers & Rishikesh | Spanning glacial Himalayan riverheads, alpine wildflower meadows, and terraced Kumaon villages, Uttarakhand unites high-altitude pilgrimage routes with tranquil forest retreats. | Rishikesh, Nainital, Badrinath | Nature, Adventure, Religious | Aipan ritual geometric art, ringal bamboo craft & pichora veils | Kafuli, Aloo ke gutke, Bhatt ki churkani & Bal mithai | March to June & September to November | Alpine wildflower peaks July–September; crisp clear views in October. | Valley of Flowers: High-altitude UNESCO biosphere meadow bursting with seasonal Himalayan flora.. Rishikesh & Ganga Foothills: Suspension bridges, quiet riverbanks, and forested ashram terraces.. Nainital & Kumaon Lakes: Emerald mountain lakes framed by oak ridges and timber-verandah cottages. | uttarakhand rishikesh nainital badrinath dehradun valley of flowers"
+  },
+  {
+    "slug": "west-bengal",
+    "name": "West Bengal",
+    "zone": "East",
+    "type": "State",
+    "capital": "Kolkata",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature"
+    ],
+    "text": "West Bengal | State | East India | Kolkata | Darjeeling & Sundarbans | Running from misty Darjeeling tea gardens beneath Khangchendzonga down through terracotta temple towns and Kolkata’s literary avenues to the tidal mangroves of the Sundarbans. | Kolkata, Darjeeling, Sundarbans | Heritage, Nature | Kantha stitched textiles, Bankura terracotta horses & Baluchari sarees | Machher jhol, Shukto, Mishti doi & Darjeeling first-flush tea | October to March | Crisp cultural autumn season; cool mountain air in Darjeeling. | Darjeeling Himalayan Hills: High tea terraces and historic narrow-gauge railway facing snow-clad peaks.. Sundarbans Mangrove Delta: World’s largest tidal mangrove forest threaded by winding estuaries.. Bishnupur Terracotta Temples: 17th-century curved bangla-roof shrines adorned with epic clay panels. | west bengal kolkata darjeeling sundarbans"
+  },
+  {
+    "slug": "andaman-and-nicobar-islands",
+    "name": "Andaman and Nicobar Islands",
+    "zone": "South",
+    "type": "Union Territory",
+    "capital": "Sri Vijaya Puram",
+    "bestTime": "November to April",
+    "categories": [
+      "Nature",
+      "Adventure",
+      "Heritage"
+    ],
+    "text": "Andaman and Nicobar Islands | Union Territory | South India | Sri Vijaya Puram | Radhanagar Beach & Coral Reefs | An emerald archipelago scattered across the Bay of Bengal, uniting crescent white-sand beaches, sheltered coral reefs, dense rainforest trails, and poignant maritime history. | Port Blair, Havelock, Neil Island | Nature, Adventure, Heritage | Shell inlay work, palm-leaf basketry & carved padauk wood | Grilled reef seafood, Coconut prawn curry & tropical fruits | November to April | Calm crystalline waters ideal for diving and island ferries. | Radhanagar Beach: Sweeping white-sand crescent framed by towering tropical rainforest on Swaraj Dweep.. Cellular Jail, Sri Vijaya Puram: Restored coastal heritage memorial tracing India’s independence movement.. Neil Island Coral Gardens: Quiet shallow reef lagoons and natural limestone sea arches. | andaman nicobar islands port blair havelock neil island sri vijaya puram radhanagar beach coral reefs"
+  },
+  {
+    "slug": "chandigarh",
+    "name": "Chandigarh",
+    "zone": "North",
+    "type": "Union Territory",
+    "capital": "Chandigarh",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature"
+    ],
+    "text": "Chandigarh | Union Territory | North India | Chandigarh | Le Corbusier Capitol & Sukhna Lake | Conceived as an ordered modernist garden city at the foot of the Shivaliks, Chandigarh pairs Le Corbusier’s monumental concrete civic geometry with tranquil lakes and sculpted gardens. | Capitol Complex, Rock Garden | Heritage, Nature | Modernist architectural heritage & reclaimed ceramic sculpture | Chole bhature, Tandoori platters & refreshing sweet lassi | October to March | Pleasant tree-lined boulevards throughout the cool winter season. | Capitol Complex: UNESCO modernist ensemble including the Open Hand Monument and High Court.. Nek Chand Rock Garden: Whimsical terraced courtyard labyrinth built entirely from reclaimed materials.. Sukhna Lake: Calm rain-fed promenade lake framed by the distant Shivalik ridges. | chandigarh capitol complex rock garden le corbusier sukhna lake"
+  },
+  {
+    "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "zone": "West",
+    "type": "Union Territory",
+    "capital": "Daman",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Nature"
+    ],
+    "text": "Dadra and Nagar Haveli and Daman and Diu | Union Territory | West India | Daman | Diu Fort & Coastal Palms | Uniting coastal Portuguese sea forts and palm-lined coves on the Arabian Sea with inland forest sanctuaries near the Western Ghats. | Daman, Diu, Silvassa | Heritage, Nature | Warli folk painting, bamboo weaving & seashell artistry | Seafood vindaloo, Coastal fish curry & Khichdi | October to March | Gentle winter sea breezes along the rocky Diu shoreline. | Diu Fort: 16th-century sea-girt stone bastion overlooking rugged limestone cliffs.. Nagoa Beach: Horseshoe cove fringed by branching Hoka palms.. Moti Daman Ramparts: Quiet cobbled streets enclosing historic churches and shaded squares. | dadra nagar haveli daman diu silvassa diu fort coastal palms"
+  },
+  {
+    "slug": "delhi",
+    "name": "Delhi",
+    "zone": "North",
+    "type": "Union Territory",
+    "capital": "New Delhi",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious"
+    ],
+    "text": "Delhi | Union Territory | North India | New Delhi | Humayun Tomb & Red Fort | Layered across seven historic citadels along the Yamuna, Delhi seamlessly juxtaposes sandstone sultanate tombs and lively Old Delhi spice lanes with serene Lutyens avenues. | Old Delhi, New Delhi, Mehrauli | Heritage, Religious | Zardozi metallic embroidery, miniature calligraphy & stoneware pottery | Paranthe Wali Gali flatbreads, Nihari, Chaat & Kulfi falooda | October to March | Crisp sunny autumn and winter afternoons ideal for monument walks. | Humayun’s Tomb: Pioneering red-sandstone and marble garden tomb framed by charbagh channels.. Red Fort & Chandni Chowk: Imperial Mughal walled citadel opening onto bustling historic bazaars.. Mehrauli & Qutub Minar: Towering fluted sandstone victory tower surrounded by medieval arches. | delhi old delhi new delhi mehrauli humayun tomb red fort"
+  },
+  {
+    "slug": "jammu-and-kashmir",
+    "name": "Jammu and Kashmir",
+    "zone": "North",
+    "type": "Union Territory",
+    "capital": "Srinagar / Jammu",
+    "bestTime": "April to October (December to February for snow)",
+    "categories": [
+      "Nature",
+      "Adventure",
+      "Religious"
+    ],
+    "text": "Jammu and Kashmir | Union Territory | North India | Srinagar / Jammu | Dal Lake & Mughal Gardens | Framed by cedar forests, alpine lakes, saffron terraces, and terraced Mughal gardens, Jammu and Kashmir weaves timeless craft traditions into high mountain hospitality. | Srinagar, Gulmarg, Pahalgam | Nature, Adventure, Religious | Pashmina & Kani shawls, walnut wood carving & papier-mâché | Wazwan royal banquet, Rogan josh, Dum aloo & Saffron kahwa | April to October (December to February for snow) | Chinar leaves turn crimson in autumn; spring brings tulip gardens. | Dal Lake, Srinagar: Mirror-still Himalayan lake navigated by painted shikaras and cedar houseboats.. Shalimar & Nishat Bagh: Tiered Mughal pleasure gardens linked by water chutes and chinar trees.. Pahalgam & Gulmarg: Pine-scented mountain meadows and high cable-car vistas. | jammu kashmir srinagar gulmarg pahalgam dal lake mughal gardens"
+  },
+  {
+    "slug": "ladakh",
+    "name": "Ladakh",
+    "zone": "North",
+    "type": "Union Territory",
+    "capital": "Leh",
+    "bestTime": "May to September",
+    "categories": [
+      "Adventure",
+      "Nature",
+      "Religious"
+    ],
+    "text": "Ladakh | Union Territory | North India | Leh | Pangong Tso & Thiksey Gompa | Above 3,000 meters in the rain-shadow of the Great Himalaya, Ladakh unfolds as an austere high-altitude desert of turquoise glacial lakes, apricot villages, and clifftop gompas. | Leh, Nubra, Kargil | Adventure, Nature, Religious | Thangka painting, Pashmina hand-spinning & Ladakhi copper kettles | Thukpa, Skyu pasta stew, Butter tea & apricot jam | May to September | Intense high-altitude sunlight and crisp dry air; acclimatize slowly. | Pangong Tso: High-altitude endorheic lake shifting from cobalt to sapphire across sunlit ridges.. Thiksey Monastery: Twelve-storey hillside gompa overlooking the braided Indus valley.. Nubra Valley Dunes: Silver desert dunes framed by stark peaks and double-humped Bactrian camels. | ladakh leh nubra kargil pangong tso thiksey gompa"
+  },
+  {
+    "slug": "lakshadweep",
+    "name": "Lakshadweep",
+    "zone": "South",
+    "type": "Union Territory",
+    "capital": "Kavaratti",
+    "bestTime": "October to May",
+    "categories": [
+      "Nature",
+      "Adventure"
+    ],
+    "text": "Lakshadweep | Union Territory | South India | Kavaratti | Bangaram Atoll & Lagoons | Thirty-six coral atolls floating in crystal Arabian Sea lagoons, Lakshadweep rewards unhurried travelers with vibrant reefs, white sandbars, and coconut-grove stillness. | Agatti, Bangaram, Minicoy | Nature, Adventure | Coir rope spinning, coral-island boat carpentry & shell crafts | Mas huni, Tuna curry, Coconut rice & coastal snacks | October to May | Clear calm lagoons ideal for snorkeling and lagoon kayaking. | Bangaram Atoll: Teardrop coral island enclosed by luminous turquoise shallows.. Agatti Lagoon: Calm coral lagoon welcoming boats and reef swimmers beneath low palms.. Minicoy Lighthouse: Historic red-and-white coastal beacon overlooking traditional jahadhoni boats. | lakshadweep agatti bangaram minicoy kavaratti atoll lagoons"
+  },
+  {
+    "slug": "puducherry",
+    "name": "Puducherry",
+    "zone": "South",
+    "type": "Union Territory",
+    "capital": "Puducherry",
+    "bestTime": "October to March",
+    "categories": [
+      "Heritage",
+      "Religious",
+      "Nature"
+    ],
+    "text": "Puducherry | Union Territory | South India | Puducherry | White Town French Quarter | Along the Coromandel coast, Puducherry pairs ochre-walled bougainvillea lanes of its French Quarter with tranquil Tamil temple towns and meditative coastal promenades. | White Town, Auroville, Karaikal | Heritage, Religious, Nature | Handmade recycled paper, stoneware ceramics & linen block prints | Creole seafood curry, Wood-fired sourdough & South Indian filter coffee | October to March | Sea breezes cool the shady grid of White Town mornings and evenings. | White Town French Quarter: Quiet tree-shaded lanes framed by mustard and ivory courtyard villas.. Promenade Beach: Pedestrianised rocky seafront stretching past colonial statues at dusk.. Auroville Matrimandir: Contemplative geodesic sanctuary set amid regenerated tropical forest. | puducherry white town auroville karaikal french quarter"
+  }
+]

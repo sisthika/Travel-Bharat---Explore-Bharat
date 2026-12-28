@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Stories &amp; Field Notes — TravelBharat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6600dbbe067118db===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F5EBDD',
+        'soft-ivory': '#FAF7F1',
+        'storm-blue': '#8299AC',
+        'deep-burgundy': '#5A0F2E',
+        'antique-gold': '#D4AF37',
+        'primary': '#5A0F2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEF',
+        'on-primary-container': '#3A0019',
+        'secondary': '#4B6172',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CBE3F7',
+        'on-secondary-container': '#1C3343',
+        'tertiary': '#735C00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFCC',
+        'on-tertiary-container': '#3C2F00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'surface': '#FAF7F1',
+        'surface-dim': '#EBE1D3',
+        'surface-bright': '#FFFDF9',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF7F1',
+        'surface-container': '#F5EBDD',
+        'surface-container-high': '#EBE1D3',
+        'surface-container-highest': '#E2D6C5',
+        'on-surface': '#1F1B13',
+        'on-surface-variant': '#534246',
+        'outline': '#867276',
+        'outline-variant': '#D9C1C5',
+        'inverse-surface': '#353027',
+        'inverse-on-surface': '#F9EFE1',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased">
+
+  <!-- Shared Navigation Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <circle cx="14" cy="14" r="12.5" stroke="currentColor" stroke-width="1.2"></circle>
+          <path d="M14 4L16.5 11.5L24 14L16.5 16.5L14 24L11.5 16.5L4 14L11.5 11.5L14 4Z" stroke="#D4AF37" stroke-width="1.2" fill="none"></path>
+          <circle cx="14" cy="14" r="2.2" fill="currentColor"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">TravelBharat</span>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-widest" data-design-text-token="label-sm">Atlas of India</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+        <a href="../explore/ExploreIndia.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Explore India</a>
+        <a href="../destination/StateDestination.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">State Dossier</a>
+        <a href="../about/About.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../explore/ExploreIndia.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container">
+          <span data-design-text-token="label-lg">All 36 Regions</span>
+        </a>
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-md">
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-sm">
+        <a href="../home/Home.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">Home</a>
+        <a href="../explore/ExploreIndia.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">Explore India (28 States &amp; 8 UTs)</a>
+        <a href="../destination/StateDestination.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">State Dossier</a>
+        <a href="../about/About.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">About TravelBharat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Top Contextual Bar -->
+    <div class="bg-surface-container-low border-b border-outline-variant py-gutter-md">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-primary hover:underline">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to Home</span>
+        </a>
+        <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Editorial Monograph</span>
+      </div>
+    </div>
+
+    <!-- Lead Essay Hero -->
+    <section class="bg-surface-container border-b border-outline-variant py-gutter-xl lg:py-section">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="px-2.5 py-1 rounded-xs bg-primary/10 text-primary border border-primary/20 font-label text-label-sm uppercase" data-design-text-token="label-sm">Lead Essay</span>
+            <span class="font-label text-label-md uppercase text-tertiary" data-design-text-token="label-md">Uttar Pradesh · 6 min read</span>
+          </div>
+          <h1 class="font-headline text-display-md-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Dawn Along the Dashashwamedh Steps
+          </h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Before the river mist lifts over Varanasi, brass bells, conch shells, and wooden oars set the city&#39;s oldest rhythm along the crescent of stone ghats.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../destination/StateDestination.html?region=uttar-pradesh" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-md hover:bg-on-primary-container transition-colors duration-state-change">
+              <span>Read Uttar Pradesh Dossier</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Dashashwamedh+Ghat+Varanasi+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-sm border border-outline bg-surface-container-lowest text-primary font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+              <span>Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="aspect-[4/3] rounded-sm overflow-hidden border border-outline-variant bg-surface-container-high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAw9rPDMn0qnHH2XjKrLAOl9m7lzcHOrNULDiVG7AsOoGmWRsSV9Fwa76001la96HgBAleEsD0Dm3A51_ksni7panCjUjfNoQXGHcFufxhb9VEAc2Hcp_92-UhXm7Npr5SGsCtBO5DX7EkfpURQjUuKMhw4mAgGirm6xKZIuOFz_HwUwJncdhVig-lzTQ_4s-7wpEqUBQVfYTY9HcR7gJEQdW-ymZILLJxeYk_p_fkiecrICq8cMSUe" alt="Evening lamps and stone steps at Varanasi Ganga Ghats, Uttar Pradesh" class="w-full h-full object-cover" data-stitch-original-src="efd7df37df66f7e6===../../images/varanasi_ghats.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stories Grid with Category Filter -->
+    <section class="py-section bg-surface">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md border-b border-outline-variant pb-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Dispatches Across Bharat</h2>
+            <p id="stories-count" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Showing 6 editorial stories across India</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Filter travel stories">
+            <button type="button" data-story-tab="all" class="story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors">All (6)</button>
+            <button type="button" data-story-tab="heritage" class="story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container transition-colors">Heritage (2)</button>
+            <button type="button" data-story-tab="wilderness" class="story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container transition-colors">Wilderness (2)</button>
+            <button type="button" data-story-tab="craft" class="story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container transition-colors">Living Craft (2)</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-story-cat="heritage" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDX8_E10Ok4zoCV5vojLanHgBGv1wW0OxcPBJP7dCrAIGqEjS9Wn-GDOiY1Ex8yFB7VOrNC-gtC2HzDS_v7RKqvn8IHKrJ1VInOJumFN4p8azyldCNgTEsTmvrnEzMuNa7pwQRme8rhcZt3B4jZi9jykW2eyJ6TsEUk310R_1QsfQn4kW5zRFwX5wzs243k1A24YGgwJas4Vw2QpUM4WcPjkTBgr4rXP1wZDQfh0KNrwwB0Ng" alt="Granite stone temples at Hampi, Karnataka" class="w-full h-full object-cover" data-stitch-original-src="4d0f924d040393ca===../../images/hampi_ruins.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-primary">Heritage · Karnataka</span>
+                <span class="font-label text-label-sm text-on-surface-variant">5 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Granite &amp; Silence in Vijayanagara</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">Walking the Tungabhadra boulders of Hampi where musical stone pillars and ruined royal bazaars still catch the monsoon wind.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=karnataka" class="font-label text-label-sm text-primary hover:underline">Karnataka Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Hampi+Vijayanagara+Karnataka+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-story-cat="wilderness" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrUSRj7DYR2kCaVYEXAHDsd4NqKL56kGDEZNjsyQ5fbbafxlcjHqQ6eKF0L4OZdLEXHwh_iHWG3mrtvjJCfa2NHaBBaJRVjhVpK5UUI1hW-1pUh6_YAf7FE4xU8XKMGQH2RbtRm6FGGqGfgkLUtmLuBCsGEiY0mlRCcCa9PlEz_duIetB2BCDJ3DPht2XCB2J1Jn8yradqn7StMaR-y1zBPaIHIvuvkggu9pFNgvv628qNK5qQqTWp" alt="Misty grasslands of Kaziranga National Park, Assam" class="w-full h-full object-cover" data-stitch-original-src="9919a750b18a0d60===../../images/kaziranga_park.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-secondary">Wilderness · Assam</span>
+                <span class="font-label text-label-sm text-on-surface-variant">4 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Mist Over the Brahmaputra</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">Tracking greater one-horned rhinos at daybreak across Kaziranga&#39;s tall elephant grass and riverine beels.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=assam" class="font-label text-label-sm text-primary hover:underline">Assam Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Kaziranga+National+Park+Assam+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-story-cat="craft" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgPMdXWgRMBFVd1aLOQVe8KgcTL15d9elbACn9xYf-hFzDDBDz9HFIkukNZ_dYef31Ok4jz9h3DjmsNVxFMvLUeGjSTakKu__CN6db6q2keUhfQUD3L5PMmNmr9TIv1lrr8IEQx2YCvMOEWlLCC9kEWvf2PsAma-MPeWd_-iDaaAJDEmBEUY-T_ztMu8j9Wj1Axa4WkrZRJhvPdlsLUAYB21p5JpHYZgMNMEMqKWdGYdgISjEx1uH-dIw630aF-w" alt="Living root bridge over clear stream in Nongriat, Meghalaya" class="w-full h-full object-cover" data-stitch-original-src="cd8a1521f1513f2d===../../images/meghalaya_root_bridge.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-tertiary">Living Craft · Meghalaya</span>
+                <span class="font-label text-label-sm text-on-surface-variant">7 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Bridges Grown from Banyan Roots</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">How Khasi communities coax aerial fig roots across monsoon gorges over decades to weave living footbridges.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=meghalaya" class="font-label text-label-sm text-primary hover:underline">Meghalaya Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Nongriat+Living+Root+Bridge+Meghalaya+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-story-cat="wilderness" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbF3vjT5kIVlNMcGz-FEX1ZG48RUh2ci_34__XKN0OXbb7OatXlcajw1uenO6aSuq2lCYH8QcdrS_QSy7tXA6IdCQ5XiH59UPF9BGKqG6F76YQfaNpEHBu9q6Fq5Ljg6wjGxglmxf1eniBs3suOxb0wbwdGjk3wDjum9nOehK6p5AUuLLTzGI1xWDXqqc2kwHtj1VMf_ZXeXG1mAHGPg3u6nC1HRwyPR18wPy4aULeoLvk_ipicrd2" alt="High mountain valley in Spiti, Himachal Pradesh" class="w-full h-full object-cover" data-stitch-original-src="70ea9b5cba6dc4fd===../../images/himachal_spiti.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-secondary">Wilderness · Himachal</span>
+                <span class="font-label text-label-sm text-on-surface-variant">6 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Monasteries Above the Spiti River</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">Tracing high-altitude roads past mud-brick villages, fossil beds, and centuries-old Tibetan gompas.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=himachal-pradesh" class="font-label text-label-sm text-primary hover:underline">Himachal Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Key+Monastery+Spiti+Himachal+Pradesh+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-story-cat="craft" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBc0j1LiBMBDDghrnN4hO7vjbb6THv_KDjMGFOF34UpYa4KUweVx7qlfm8PSPe0tKTBCxWQWQKe7dzG7cbAIeyUNNttVRSJDMWi9pBYMOC36yFJUxZaT6-TCtWtH707p4kYbkInONXVWoiDxGDkVteBVBha6L55zn_fe3KBfBHvUbg9thPg-SCMnWs20-DZzueTY-Y9L8w7477kgh78MFQmTrtAYLmAxo6--yl7MLRk9UK-Yg4oM9O4l1__ZO6E" alt="Handloom silk weaving in deep burgundy and gold" class="w-full h-full object-cover" data-stitch-original-src="82ec64107515f935===../../images/indian_craft_textile.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-tertiary">Living Craft · Rajasthan</span>
+                <span class="font-label text-label-sm text-on-surface-variant">5 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Looms, Natural Dyes &amp; Block Prints</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">Inside family workshops preserving hand-carved teak blocks, indigo vats, and metallic zari brocade.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=rajasthan" class="font-label text-label-sm text-primary hover:underline">Rajasthan Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Bagru+Block+Printing+Jaipur+Rajasthan+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-story-cat="heritage" class="story-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full">
+            <div class="aspect-[16/10] bg-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6hZi-r7IPCu-AyodrzwThg1oOV2OcMcdx8epRSmUQS--h8G12MKHqaaVCowy4aPQGY6QNUQ1_qxt50-01Ae2M8iwosxVKNXG_sCkJPc96q8KIgMsx0uoIdNEFUj5t7efEzR_ynInz8inQRvW3rphQHjSWAExEwzdKWESxCJff3OcVPCfd7VYK2EIpCRXuG1siQs3pC_mUL7J0v7iuDSxV2GPGhYL4LJ4RI5sDph33uE_G9TkYMzEYH6A" alt="Wooden houseboat gliding on Kerala backwaters at sunset" class="w-full h-full object-cover" data-stitch-original-src="c1b1c0b1ef5f9376===../../images/kerala_backwaters.jpg">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm uppercase text-primary">Heritage · Kerala</span>
+                <span class="font-label text-label-sm text-on-surface-variant">5 min read</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface">Spice Routes &amp; Malabar Canals</h3>
+              <p class="font-body text-body-md text-on-surface-variant flex-1">Sailing Coir-stitched kettuvallams through Kuttanad&#39;s below-sea-level rice paddies and historic spice ports.</p>
+              <div class="pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-2">
+                <a href="../destination/StateDestination.html?region=kerala" class="font-label text-label-sm text-primary hover:underline">Kerala Dossier</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Alleppey+Backwaters+Kerala+India" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-label text-label-sm text-tertiary hover:underline">
+                  <span>Google Maps</span>
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Editorial Footer -->
+  <footer class="bg-primary text-on-primary border-t border-antique-gold/40">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-section">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-on-primary/20">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-on-primary" data-design-text-token="headline-md">TravelBharat</span>
+          <p class="font-body text-body-md text-warm-cream max-w-sm" data-design-text-token="body-md">
+            An independent digital tourism atlas dedicated to exploring all 28 Indian States and 8 Union Territories with cultural depth.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase text-antique-gold" data-design-text-token="label-md">Atlas Pages</span>
+          <a href="../home/Home.html" class="font-body text-body-sm text-warm-cream hover:underline">Home</a>
+          <a href="../explore/ExploreIndia.html" class="font-body text-body-sm text-warm-cream hover:underline">Explore India (36 Regions)</a>
+          <a href="../destination/StateDestination.html" class="font-body text-body-sm text-warm-cream hover:underline">State &amp; UT Dossiers</a>
+          <a href="../categories/Categories.html" class="font-body text-body-sm text-warm-cream hover:underline">Categories</a>
+          <a href="TravelStories.html" class="font-body text-body-sm text-warm-cream hover:underline">Travel Stories</a>
+          <a href="../about/About.html" class="font-body text-body-sm text-warm-cream hover:underline">About &amp; Contact</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase text-antique-gold" data-design-text-token="label-md">Featured Regions</span>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="../destination/StateDestination.html?region=rajasthan" class="font-body text-body-sm text-warm-cream hover:underline">Rajasthan</a>
+            <a href="../destination/StateDestination.html?region=kerala" class="font-body text-body-sm text-warm-cream hover:underline">Kerala</a>
+            <a href="../destination/StateDestination.html?region=tamil-nadu" class="font-body text-body-sm text-warm-cream hover:underline">Tamil Nadu</a>
+            <a href="../destination/StateDestination.html?region=ladakh" class="font-body text-body-sm text-warm-cream hover:underline">Ladakh</a>
+            <a href="../destination/StateDestination.html?region=assam" class="font-body text-body-sm text-warm-cream hover:underline">Assam</a>
+            <a href="../destination/StateDestination.html?region=odisha" class="font-body text-body-sm text-warm-cream hover:underline">Odisha</a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-warm-cream">
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">© 2026 TravelBharat — Explore India State by State</span>
+        <span class="font-label text-label-sm uppercase tracking-wider text-antique-gold" data-design-text-token="label-sm">28 States · 8 Union Territories</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) { menu.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+          else { menu.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+
+      var tabs = document.querySelectorAll('.story-tab');
+      var cards = document.querySelectorAll('.story-card');
+      var countEl = document.getElementById('stories-count');
+
+      function filterStories(cat) {
+        var visible = 0;
+        cards.forEach(function (c) {
+          var match = cat === 'all' || c.getAttribute('data-story-cat') === cat;
+          if (match) { c.removeAttribute('hidden'); visible++; }
+          else { c.setAttribute('hidden', ''); }
+        });
+        tabs.forEach(function (t) {
+          var active = t.getAttribute('data-story-tab') === cat;
+          t.className = active
+            ? 'story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-primary text-on-primary transition-colors'
+            : 'story-tab px-gutter-md py-1.5 rounded-sm font-label text-label-md bg-surface-container-lowest border border-outline-variant text-on-surface hover:bg-surface-container transition-colors';
+        });
+        if (countEl) {
+          countEl.textContent = 'Showing ' + visible + ' editorial ' + (visible === 1 ? 'story' : 'stories') + ' across India';
+        }
+      }
+
+      tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+          filterStories(t.getAttribute('data-story-tab'));
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

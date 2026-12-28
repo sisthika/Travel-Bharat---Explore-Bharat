@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — TravelBharat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="6600dbbe067118db===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-cream': '#F5EBDD',
+        'soft-ivory': '#FAF7F1',
+        'storm-blue': '#8299AC',
+        'deep-burgundy': '#5A0F2E',
+        'antique-gold': '#D4AF37',
+        'primary': '#5A0F2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFECEF',
+        'on-primary-container': '#3A0019',
+        'secondary': '#4B6172',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CBE3F7',
+        'on-secondary-container': '#1C3343',
+        'tertiary': '#735C00',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFEFCC',
+        'on-tertiary-container': '#3C2F00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'surface': '#FAF7F1',
+        'surface-dim': '#EBE1D3',
+        'surface-bright': '#FFFDF9',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF7F1',
+        'surface-container': '#F5EBDD',
+        'surface-container-high': '#EBE1D3',
+        'surface-container-highest': '#E2D6C5',
+        'on-surface': '#1F1B13',
+        'on-surface-variant': '#534246',
+        'outline': '#867276',
+        'outline-variant': '#D9C1C5',
+        'inverse-surface': '#353027',
+        'inverse-on-surface': '#F9EFE1',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-reveal': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col antialiased">
+
+  <!-- Shared Navigation Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <circle cx="14" cy="14" r="12.5" stroke="currentColor" stroke-width="1.2"></circle>
+          <path d="M14 4L16.5 11.5L24 14L16.5 16.5L14 24L11.5 16.5L4 14L11.5 11.5L14 4Z" stroke="#D4AF37" stroke-width="1.2" fill="none"></path>
+          <circle cx="14" cy="14" r="2.2" fill="currentColor"></circle>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">TravelBharat</span>
+          <span class="font-label text-label-sm uppercase text-on-surface-variant tracking-widest" data-design-text-token="label-sm">Atlas of India</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../home/Home.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+        <a href="../explore/ExploreIndia.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Explore India</a>
+        <a href="../destination/StateDestination.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">State Dossier</a>
+        <a href="About.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-primary py-1" data-design-text-token="label-lg">About</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../explore/ExploreIndia.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container">
+          <span data-design-text-token="label-lg">All 36 Regions</span>
+        </a>
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-low px-gutter-md py-gutter-md">
+      <nav aria-label="Mobile" class="flex flex-col gap-gutter-sm">
+        <a href="../home/Home.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">Home</a>
+        <a href="../explore/ExploreIndia.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">Explore India (28 States &amp; 8 UTs)</a>
+        <a href="../destination/StateDestination.html" class="px-gutter-sm py-2 font-label text-label-lg text-on-surface hover:bg-surface-container rounded-sm" data-design-text-token="label-lg">State Dossier</a>
+        <a href="About.html" aria-current="page" class="px-gutter-sm py-2 font-label text-label-lg text-primary bg-surface-container rounded-sm" data-design-text-token="label-lg">About TravelBharat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- About Hero -->
+    <section class="bg-surface-container border-b border-outline-variant py-section">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md uppercase tracking-widest text-primary" data-design-text-token="label-md">About TravelBharat</span>
+            <h1 class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance" data-design-text-token="display-md">
+              An Editorial Digital Atlas of India&#39;s Living Heritage.
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              TravelBharat was conceived to present every corner of India—all 28 States and 8 Union Territories—with the care, accuracy, and quiet dignity of a print monograph.
+            </p>
+          </div>
+          <div class="lg:col-span-5">
+            <figure class="bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden">
+              <div class="aspect-[16/10] overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1nRmkgB5bzWHovc9dqE_1U5SYE65eDa81rs84FF6WOsL6jqjvYX50IvKiG0gyP9H1biFMn2oTmOybeM3ZGbYodBFPz28ObDL51DCGQLAmunarwziWZvOI2w3r65xX0iQX5AUdQovpGg76uKaAFE8LGj1X6gcCwTfa-tWJU16RZcUyVn7F_C7bPmInGMomqx3831eRFKkmHDRRVNfu2pNewDiOXvJ-plwOYjUYoTZFRNwDb8-FCwnyUfJaaRmr-g" alt="Archival TravelBharat atlas folio with antique brass compass and handwoven Indian textile" class="w-full h-full object-cover" data-stitch-original-src="e6f64b8356c446f8===../../images/about_editorial_atlas.jpg">
+              </div>
+              <figcaption class="px-gutter-md py-gutter-sm border-t border-outline-variant font-label text-label-sm text-on-surface-variant">
+                TravelBharat Editorial Desk — Curating 28 States &amp; 8 Union Territories
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision & Mission + Cultural Preservation -->
+    <section class="py-section bg-surface">
+      <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+            <article class="flex flex-col gap-gutter-sm pb-gutter-xl border-b border-outline-variant">
+              <span class="font-label text-label-md uppercase text-tertiary" data-design-text-token="label-md">Project Vision &amp; Mission</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Every State Given Equal Weight</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Too often, travel guides reduce India to a handful of familiar circuits. TravelBharat maps the full breadth of the republic: from Arunachal Pradesh&#39;s orchid valleys and Mizoram&#39;s bamboo hills to Lakshadweep&#39;s coral lagoons and Chhattisgarh&#39;s ancient terracotta traditions.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-sm pb-gutter-xl border-b border-outline-variant">
+              <span class="font-label text-label-md uppercase text-secondary" data-design-text-token="label-md">Explore India&#39;s Diversity</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">36 Regions, Infinite Geographies</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Across six climatic zones, travelers encounter high-altitude Himalayan deserts, alluvial river plains, mangrove deltas, volcanic plateaus, and tropical archipelagos—each sustaining distinct architectural vocabularies, harvest festivals, and culinary lineages.
+              </p>
+            </article>
+
+            <article class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Cultural Preservation</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Responsible Discovery &amp; Craft Stewardship</h2>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                By spotlighting regional crafts, sacred groves, seasonal travel windows, and community-led heritage trails, TravelBharat encourages unhurried, respectful travel that sustains local artisans and fragile ecosystems.
+              </p>
+            </article>
+          </div>
+
+          <!-- Contact Information & Inquiry Form -->
+          <aside class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-outline-variant">
+              <span class="font-label text-label-md uppercase text-primary" data-design-text-token="label-md">Contact &amp; Editorial Desk</span>
+              <h2 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Write to the Atlas Team</h2>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Suggest a lesser-known heritage site, regional festival, or conservation initiative.</p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm font-body text-body-md text-on-surface">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">mail</span>
+                <span>editorial@travelbharat.atlas</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary text-[20px]" aria-hidden="true">location_on</span>
+                <span>Janpath Editorial Studio, New Delhi 110001</span>
+              </div>
+            </div>
+
+            <form id="about-contact-form" class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Your Name</span>
+                <input id="contact-name" type="text" required placeholder="Aarav Mehta" class="w-full px-gutter-md py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email Address</span>
+                <input id="contact-email" type="email" required placeholder="aarav@example.in" class="w-full px-gutter-md py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Message or Regional Tip</span>
+                <textarea id="contact-message" rows="3" required placeholder="Share a heritage site or travel note..." class="w-full px-gutter-md py-2.5 rounded-sm border border-outline bg-surface text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-on-primary-container transition-colors">
+                <span data-design-text-token="label-lg">Send Editorial Note</span>
+              </button>
+
+              <p id="contact-feedback" hidden class="font-body text-body-sm text-primary bg-primary-container p-gutter-sm rounded-sm" role="status">
+                Thank you. Your regional note has been recorded for our editorial desk.
+              </p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Editorial Footer -->
+  <footer class="bg-primary text-on-primary border-t border-antique-gold/40">
+    <div class="max-w-[1280px] mx-auto px-gutter-md lg:px-page-margin py-section">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-on-primary/20">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-headline-md text-on-primary" data-design-text-token="headline-md">TravelBharat</span>
+          <p class="font-body text-body-md text-warm-cream max-w-sm" data-design-text-token="body-md">
+            An independent digital tourism atlas dedicated to exploring all 28 Indian States and 8 Union Territories with cultural depth.
+          </p>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase text-antique-gold" data-design-text-token="label-md">Atlas Pages</span>
+          <a href="../home/Home.html" class="font-body text-body-sm text-warm-cream hover:underline">Home</a>
+          <a href="../explore/ExploreIndia.html" class="font-body text-body-sm text-warm-cream hover:underline">Explore India (36 Regions)</a>
+          <a href="../destination/StateDestination.html" class="font-body text-body-sm text-warm-cream hover:underline">State &amp; UT Dossiers</a>
+          <a href="../categories/Categories.html" class="font-body text-body-sm text-warm-cream hover:underline">Categories</a>
+          <a href="../stories/TravelStories.html" class="font-body text-body-sm text-warm-cream hover:underline">Travel Stories</a>
+          <a href="About.html" class="font-body text-body-sm text-warm-cream hover:underline">About &amp; Contact</a>
+        </div>
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md uppercase text-antique-gold" data-design-text-token="label-md">Featured Regions</span>
+          <div class="grid grid-cols-2 gap-gutter-xs">
+            <a href="../destination/StateDestination.html?region=rajasthan" class="font-body text-body-sm text-warm-cream hover:underline">Rajasthan</a>
+            <a href="../destination/StateDestination.html?region=kerala" class="font-body text-body-sm text-warm-cream hover:underline">Kerala</a>
+            <a href="../destination/StateDestination.html?region=tamil-nadu" class="font-body text-body-sm text-warm-cream hover:underline">Tamil Nadu</a>
+            <a href="../destination/StateDestination.html?region=ladakh" class="font-body text-body-sm text-warm-cream hover:underline">Ladakh</a>
+            <a href="../destination/StateDestination.html?region=assam" class="font-body text-body-sm text-warm-cream hover:underline">Assam</a>
+            <a href="../destination/StateDestination.html?region=odisha" class="font-body text-body-sm text-warm-cream hover:underline">Odisha</a>
+          </div>
+        </div>
+      </div>
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-warm-cream">
+        <span class="font-body text-body-sm" data-design-text-token="body-sm">© 2026 TravelBharat — Explore India State by State</span>
+        <span class="font-label text-label-sm uppercase tracking-wider text-antique-gold" data-design-text-token="label-sm">28 States · 8 Union Territories</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var form = document.getElementById('about-contact-form');
+      var feedback = document.getElementById('contact-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.removeAttribute('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

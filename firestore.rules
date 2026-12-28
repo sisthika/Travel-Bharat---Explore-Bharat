@@ -1,0 +1,128 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Core helpers
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function hasVerifiedEmail() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return hasVerifiedEmail() && request.auth.token.email == 'sisthikaamoorthi@gmail.com';
+    }
+
+    function isValidId(id) {
+      return id is string
+        && id.size() >= 1
+        && id.size() <= 128
+        && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function isSafeImageUrl(url) {
+      return url is string
+        && url.size() <= 500
+        && (url == '' || url.matches('^https://.*') || url.matches('^/.*'));
+    }
+
+    function isValidFavorite(data) {
+      return data.keys().hasAll(['itemType', 'itemId', 'title', 'subtitle', 'regionSlug', 'image', 'createdAt'])
+        && data.keys().hasOnly(['itemType', 'itemId', 'title', 'subtitle', 'regionSlug', 'image', 'createdAt'])
+        && data.itemType in ['region', 'landmark', 'story']
+        && data.itemId is string && data.itemId.size() >= 1 && data.itemId.size() <= 120
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.subtitle is string && data.subtitle.size() <= 200
+        && data.regionSlug is string && data.regionSlug.size() >= 1 && data.regionSlug.size() <= 80
+        && isSafeImageUrl(data.image)
+        && data.createdAt == request.time;
+    }
+
+    function isValidItinerary(data, isCreate) {
+      return data.keys().hasAll(['title', 'regionSlug', 'regionName', 'days', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['title', 'regionSlug', 'regionName', 'days', 'createdAt', 'updatedAt'])
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 120
+        && data.regionSlug is string && data.regionSlug.size() >= 1 && data.regionSlug.size() <= 80
+        && data.regionName is string && data.regionName.size() >= 1 && data.regionName.size() <= 80
+        && data.days is list && data.days.size() >= 1 && data.days.size() <= 21
+        && data.updatedAt == request.time
+        && (!isCreate || data.createdAt == request.time);
+    }
+
+    function isValidRecentView(data) {
+      return data.keys().hasAll(['regionSlug', 'regionName', 'zone', 'image', 'viewedAt'])
+        && data.keys().hasOnly(['regionSlug', 'regionName', 'zone', 'image', 'viewedAt'])
+        && data.regionSlug is string && data.regionSlug.size() >= 1 && data.regionSlug.size() <= 80
+        && data.regionName is string && data.regionName.size() >= 1 && data.regionName.size() <= 80
+        && data.zone is string && data.zone.size() >= 1 && data.zone.size() <= 40
+        && isSafeImageUrl(data.image)
+        && data.viewedAt == request.time;
+    }
+
+    function isValidCommunityNote(data, isCreate) {
+      return data.keys().hasAll(['regionSlug', 'regionName', 'authorUid', 'authorLabel', 'tipType', 'title', 'body', 'createdAt'])
+        && data.keys().hasOnly(['regionSlug', 'regionName', 'authorUid', 'authorLabel', 'tipType', 'title', 'body', 'createdAt'])
+        && data.regionSlug is string && data.regionSlug.size() >= 1 && data.regionSlug.size() <= 80
+        && data.regionName is string && data.regionName.size() >= 1 && data.regionName.size() <= 80
+        && data.authorUid is string && data.authorUid.size() >= 1 && data.authorUid.size() <= 128
+        && data.authorLabel is string && data.authorLabel.size() >= 1 && data.authorLabel.size() <= 60
+        && data.tipType in ['logistics', 'culture', 'food', 'season']
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 120
+        && data.body is string && data.body.size() >= 10 && data.body.size() <= 1200
+        && (!isCreate || (data.authorUid == request.auth.uid && data.createdAt == request.time));
+    }
+
+    // Private per-user collections
+    match /users/{userId}/favorites/{favId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidId(favId) && isValidFavorite(request.resource.data);
+      allow update: if false;
+      allow delete: if isOwner(userId);
+    }
+
+    match /users/{userId}/itineraries/{itineraryId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId) && isValidId(itineraryId) && isValidItinerary(request.resource.data, true);
+      allow update: if isOwner(userId)
+        && isValidId(itineraryId)
+        && isValidItinerary(request.resource.data, false)
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['title', 'days', 'updatedAt']);
+      allow delete: if isOwner(userId);
+    }
+
+    match /users/{userId}/recentViews/{regionSlug} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId) && isValidId(regionSlug) && isValidRecentView(request.resource.data);
+      allow delete: if isOwner(userId);
+    }
+
+    // Public non-PII community field notes
+    match /communityNotes/{noteId} {
+      allow read: if true;
+      allow create: if hasVerifiedEmail() && isValidId(noteId) && isValidCommunityNote(request.resource.data, true);
+      allow update: if hasVerifiedEmail()
+        && isValidId(noteId)
+        && resource.data.authorUid == request.auth.uid
+        && isValidCommunityNote(request.resource.data, false)
+        && request.resource.data.authorUid == resource.data.authorUid
+        && request.resource.data.regionSlug == resource.data.regionSlug
+        && request.resource.data.regionName == resource.data.regionName
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['tipType', 'title', 'body']);
+      allow delete: if hasVerifiedEmail() && (resource.data.authorUid == request.auth.uid || isAdmin());
+    }
+
+    // Default deny fallback
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
